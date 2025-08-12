@@ -1,0 +1,21 @@
+## 🚀 Запуск проекта
+
+```bash
+# Установить зависимости
+npm install
+
+# Запустить PostgreSQL и Redis в Docker
+docker compose up -d
+
+# Применить миграции
+npm run typeorm migration:run
+
+# Запуск тестов
+npm test
+
+# Запустить в dev-режиме
+npm run start:dev
+
+# Swagger-документация
+# Открыть в браузере: http://localhost:3000/api/docs
+```
