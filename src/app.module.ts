@@ -10,7 +10,6 @@ import { redisStore } from "cache-manager-redis-yet";
 @Module({
   imports: [
     ConfigModule.forRoot({ isGlobal: true }),
-    // Cache (Redis)
     CacheModule.registerAsync({
       isGlobal: true,
       inject: [ConfigService],
@@ -26,7 +25,6 @@ import { redisStore } from "cache-manager-redis-yet";
         return { store };
       },
     }),
-    // TypeORM
     TypeOrmModule.forRootAsync({
       inject: [ConfigService],
       useFactory: (cfg: ConfigService) => ({
